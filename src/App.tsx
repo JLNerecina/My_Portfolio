@@ -36,6 +36,7 @@ import Tilt from 'react-parallax-tilt';
 import { BarChart, Bar, XAxis, Tooltip, ResponsiveContainer, Cell, YAxis } from 'recharts';
 import { GitHubCalendar } from 'react-github-calendar';
 import { GitHubStats } from './components/GitHubStats';
+import { WorkExperienceSection } from './components/WorkExperience';
 import jsPDF from 'jspdf';
 
 // --- LIQUID GLASS COMPONENT ---
@@ -274,7 +275,7 @@ export default function App() {
     };
 
     const observer = new IntersectionObserver(observerCallback, observerOptions);
-    const sections = ['home', 'about', 'timeline', 'skills', 'projects'];
+    const sections = ['home', 'about', 'experience', 'timeline', 'skills', 'projects', 'linkedin-posts'];
     sections.forEach(id => {
       const el = document.getElementById(id);
       if (el) observer.observe(el);
@@ -679,6 +680,7 @@ export default function App() {
               {[
                 { id: 'home', label: 'Home', icon: <Home className="w-4 h-4" /> },
                 { id: 'about', label: 'About', icon: <User className="w-4 h-4" /> },
+                { id: 'experience', label: 'Experience', icon: <Briefcase className="w-4 h-4" /> },
                 { id: 'timeline', label: 'Journey', icon: <LineChart className="w-4 h-4" /> },
                 { id: 'skills', label: 'Skills', icon: <Code2 className="w-4 h-4" /> },
                 { id: 'projects', label: 'Projects', icon: <FolderOpen className="w-4 h-4" /> },
@@ -691,10 +693,10 @@ export default function App() {
                   <a 
                     href={`#${item.id}`}
                     onClick={() => setActiveSection(item.id)}
-                    className="glass-nav-item !h-[45px] lg:!w-[70px] xl:!w-[80px]"
+                    className="glass-nav-item !h-[45px] lg:!w-[64px] xl:!w-[76px]"
                   >
                     <div className="glass-nav-content">
-                      <span className="glass-nav-text text-[11px] xl:text-xs">{item.label}</span>
+                      <span className="glass-nav-text text-[10px] xl:text-xs">{item.label}</span>
                       <span className="glass-nav-icon">{item.icon}</span>
                     </div>
                   </a>
@@ -713,15 +715,16 @@ export default function App() {
         </div>
         
         {/* Mobile Navbar sticking to bottom */}
-        <nav className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 w-[95%] lg:hidden flex justify-center pointer-events-auto">
-          <ul className="glass-nav-container w-full justify-around !rounded-2xl">
+        <nav className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-md lg:hidden flex justify-center pointer-events-auto">
+          <ul className="glass-nav-container w-full justify-around !rounded-2xl !p-1.5 overflow-x-auto no-scrollbar">
             {[
-              { id: 'home', label: 'Home', icon: <Home className="w-5 h-5" /> },
-              { id: 'about', label: 'About', icon: <User className="w-5 h-5" /> },
-              { id: 'timeline', label: 'Journey', icon: <LineChart className="w-5 h-5" /> },
-              { id: 'skills', label: 'Skills', icon: <Code2 className="w-5 h-5" /> },
-              { id: 'projects', label: 'Projects', icon: <FolderOpen className="w-5 h-5" /> },
-              { id: 'linkedin-posts', label: 'Activity', icon: <Linkedin className="w-5 h-5" /> },
+              { id: 'home', label: 'Home', icon: <Home className="w-4 h-4" /> },
+              { id: 'about', label: 'About', icon: <User className="w-4 h-4" /> },
+              { id: 'experience', label: 'Work', icon: <Briefcase className="w-4 h-4" /> },
+              { id: 'timeline', label: 'Journey', icon: <LineChart className="w-4 h-4" /> },
+              { id: 'skills', label: 'Skills', icon: <Code2 className="w-4 h-4" /> },
+              { id: 'projects', label: 'Projects', icon: <FolderOpen className="w-4 h-4" /> },
+              { id: 'linkedin-posts', label: 'Activity', icon: <Linkedin className="w-4 h-4" /> },
             ].map((item) => (
               <li 
                 key={item.id} 
@@ -730,10 +733,10 @@ export default function App() {
                 <a 
                   href={`#${item.id}`}
                   onClick={() => setActiveSection(item.id)}
-                  className="glass-nav-item"
+                  className="glass-nav-item !h-[45px] !w-[42px] sm:!w-[52px]"
                 >
                   <div className="glass-nav-content">
-                    <span className="glass-nav-text">{item.label}</span>
+                    <span className="glass-nav-text text-[9px] sm:text-[10px]">{item.label}</span>
                     <span className="glass-nav-icon">{item.icon}</span>
                   </div>
                 </a>
@@ -910,6 +913,9 @@ export default function App() {
           </div>
         </div>
       </section>
+
+      {/* Work Experience Section */}
+      <WorkExperienceSection />
       
       {/* Timeline Section */}
       <section id="timeline" className="py-24 bg-transparent relative">
