@@ -319,9 +319,9 @@ export default function App() {
     },
     {
       year: "2026",
-      title: "Fullstack Developer & Intern",
-      company: "Ongoing Excellence",
-      description: "Currently refining skills in AI orchestration and fullstack development while seeking impactful internship opportunities and collaborations.",
+      title: "InfoSec Intern & AI Data Specialist",
+      company: "SSS & Argos Multilingual",
+      description: "Supporting Information Systems Security at the Social Security System (SSS) and evaluating TTS & speech captioning models at Argos Multilingual with an 80%+ quality pass rate.",
       icon: <Briefcase className="w-5 h-5 text-green-400" />
     }
   ];
@@ -454,9 +454,12 @@ export default function App() {
       title: "Backend & Software Eng.",
       icon: <Terminal className="w-5 h-5 text-indigo-400" />,
       skills: [
+        { name: "Python", src: "https://cdn.simpleicons.org/python/3776AB", level: "Intermediate" },
         { name: "PHP", src: "https://cdn.simpleicons.org/php/777BB4", level: "Intermediate" },
         { name: "Laravel", src: "https://cdn.simpleicons.org/laravel/FF2D20", level: "Intermediate" },
         { name: "Java", src: "https://cdn.simpleicons.org/openjdk/FFFFFF", level: "Beginner" },
+        { name: "Git", src: "https://cdn.simpleicons.org/git/F05032", level: "Intermediate" },
+        { name: "GitHub", src: "https://cdn.simpleicons.org/github/FFFFFF", level: "Intermediate" },
         { name: "OOP", level: "Advanced" },
         { name: "Design Patterns", level: "Intermediate" },
         { name: "Data Structures", level: "Intermediate" },
@@ -464,9 +467,12 @@ export default function App() {
       ]
     },
     {
-      title: "AI Orchestration",
-      icon: <Cpu className="w-5 h-5 text-purple-400" />,
+      title: "AI Annotation & Notebooks",
+      icon: <Cpu className="w-5 h-5 text-cyan-400" />,
       skills: [
+        { name: "CVAT", level: "Intermediate" },
+        { name: "Roboflow (SAM & SAM 2)", level: "Intermediate" },
+        { name: "Google Colab", src: "https://cdn.simpleicons.org/googlecolab/F9AB00", level: "Intermediate" },
         { name: "Google AI Studio", src: "https://cdn.simpleicons.org/google/4285F4", level: "Advanced" },
         { name: "Claude Code", src: "https://cdn.simpleicons.org/anthropic/white", level: "Intermediate" },
         { name: "Antigravity", level: "Beginner" },
@@ -498,9 +504,11 @@ export default function App() {
       ]
     },
     {
-      title: "Data Science & Analytics",
+      title: "Data Science & BI Analytics",
       icon: <LineChart className="w-5 h-5 text-orange-400" />,
       skills: [
+        { name: "Pentaho", level: "Intermediate" },
+        { name: "Power BI", level: "Intermediate" },
         { name: "R", src: "https://cdn.simpleicons.org/r/276DC3", level: "Beginner" },
         { name: "Tableau Public", level: "Intermediate" },
         { name: "tidyverse", level: "Beginner" },
@@ -760,14 +768,13 @@ export default function App() {
               className="text-center lg:text-left"
             >
               <span className="inline-block px-4 py-1.5 bg-zinc-900 border border-zinc-800 text-zinc-400 text-[10px] font-mono uppercase tracking-widest rounded-lg mb-6">
-                Available for New Opportunities
+                DOST-SEI Scholar • Open to Software Dev, AI Data &amp; InfoSec Roles
               </span>
               <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.1] uppercase">
                 John Lian <span className="text-blue-500 block italic">Nerecina</span>
               </h1>
               <p className="text-lg lg:text-xl text-zinc-400 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-light">
-                Designer, Web Developer, and Database Specialist. Current CS student at <span className="font-semibold text-white">New Era University</span>. 
-                I turn complex ideas into responsive websites and robust applications.
+                Computer Science student and <span className="font-semibold text-white">DOST-SEI Scholar</span> with 3+ years of experience in data annotation, quality assurance, and information security. Currently an Information Systems Security Intern at <span className="font-semibold text-white">SSS</span> and freelance Speech Data Quality &amp; AI Training Data Specialist at <span className="font-semibold text-white">Argos Multilingual</span>.
               </p>
               <div className="flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start gap-4">
                 <a 
@@ -800,10 +807,10 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { label: "Education", value: "NEU Main" },
-              { label: "Specialty", value: "Web Dev" },
-              { label: "Location", value: "Quezon City" },
-              { label: "Role", value: "Fullstack" }
+              { label: "Scholar", value: "DOST-SEI" },
+              { label: "Experience", value: "3+ Years" },
+              { label: "Education", value: "BSCS, NEU" },
+              { label: "Focus", value: "Dev, AI & Sec" }
             ].map((stat, i) => (
               <div key={i} className="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 text-center md:text-left hover:bg-zinc-800/80 transition-colors">
                 <div className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 mb-2">{stat.label}</div>
@@ -848,8 +855,7 @@ export default function App() {
                 transition={{ duration: 0.5, delay: 0.3 }}
                 className="text-base lg:text-lg text-zinc-400 mb-6 leading-relaxed font-light"
               >
-                Currently pursuing my degree at New Era University, I am deeply invested in the ever-evolving landscape of software development. 
-                My journey began with a curiosity for how systems work, which quickly turned into a passion for creating impactful applications.
+                Computer Science student and DOST-SEI Scholar with 3+ years of experience in data annotation, quality assurance, and information security. I currently work as an Information Systems Security Intern at the Social Security System (SSS) and as a freelance Speech Data Quality and AI Training Data Specialist at Argos Multilingual, with an 80%+ pass rate on strict quality benchmarks.
               </motion.p>
               <motion.p 
                 initial={{ opacity: 0, y: 20 }}
@@ -858,7 +864,7 @@ export default function App() {
                 transition={{ duration: 0.5, delay: 0.4 }}
                 className="text-base lg:text-lg text-zinc-400 mb-8 leading-relaxed font-light"
               >
-                I believe in clean code, continuous learning, and the power of technology to solve real-world problems. 
+                I previously worked as a Quality Checker, Telephone Interviewer, and Audio Transcriber at COnsumer REpubliQ, Inc., where I handled sensitive data under privacy standards. My skills include audio and image annotation (Roboflow, CVAT), full-stack web development (React, TypeScript, Firebase), and data validation. I&apos;m looking for roles in software development, AI training data, and information security where accuracy and reliability matter.
               </motion.p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <motion.div 
@@ -873,7 +879,7 @@ export default function App() {
                   </div>
                   <div>
                     <div className="font-semibold text-sm">Education</div>
-                    <div className="text-xs text-zinc-500 font-mono">BSCS, NEU</div>
+                    <div className="text-xs text-zinc-500 font-mono">BSCS, NEU • DOST-SEI</div>
                   </div>
                 </motion.div>
                 <motion.div 
@@ -887,8 +893,8 @@ export default function App() {
                     <Briefcase className="w-5 h-5 text-blue-500" />
                   </div>
                   <div>
-                    <div className="font-semibold text-sm">Status</div>
-                    <div className="text-xs text-zinc-500 font-mono">Internships</div>
+                    <div className="font-semibold text-sm">Current Roles</div>
+                    <div className="text-xs text-zinc-500 font-mono">SSS Intern &amp; Argos</div>
                   </div>
                 </motion.div>
               </div>

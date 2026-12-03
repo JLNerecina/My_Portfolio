@@ -4,19 +4,14 @@ import {
   Briefcase, 
   Calendar, 
   MapPin, 
-  Shield, 
-  Headphones, 
-  Database, 
-  CheckCircle2, 
-  ChevronRight, 
   Sparkles,
-  ExternalLink,
-  Building2,
   FileCheck2,
-  Clock,
   Layers,
-  Terminal,
-  Activity
+  Wrench,
+  Cpu,
+  BarChart3,
+  GitBranch,
+  Terminal
 } from "lucide-react";
 
 export interface ExperienceRole {
@@ -53,6 +48,7 @@ export const WORK_EXPERIENCES: CompanyExperience[] = [
   {
     id: "argos",
     company: "Argos Multilingual",
+    totalDuration: "4 mos",
     accentGradient: "from-blue-600 via-indigo-600 to-cyan-500",
     borderGlow: "hover:border-cyan-500/40",
     logo: (
@@ -63,14 +59,57 @@ export const WORK_EXPERIENCES: CompanyExperience[] = [
     ),
     roles: [
       {
-        id: "argos-ai-specialist",
-        role: "AI Audio Transcription - Word Alignment Specialist",
+        id: "argos-speech-quality",
+        role: "Speech Data Quality Specialist",
         employmentType: "Freelance",
-        period: "Sep 2026 - Present",
-        duration: "2 mos",
+        period: "Oct 2026 - Present",
+        duration: "3 mos",
         location: "San Francisco, California, United States",
         locationType: "Remote",
         isCurrent: true,
+        category: "AI & Audio",
+        bullets: [
+          "Contributed to the evaluation and optimization of synthetic voice outputs for Text-to-Speech (TTS) models.",
+          "Analyzed audio datasets to determine model performance regarding naturalness, delivery accuracy, and the correct rendering of complex interjections.",
+          "Ensured adherence to strict quality benchmarks, consistently maintaining an 80%+ pass rate in high-stakes linguistic data evaluation.",
+          "Performed comprehensive auditory reviews to identify and mitigate issues such as audio cut-offs, missing words, and unnatural silence."
+        ],
+        skills: [
+          "English",
+          "Captions",
+          "TTS Voice Evaluation"
+        ]
+      },
+      {
+        id: "argos-ai-training-data",
+        role: "AI Training Data Specialist",
+        employmentType: "Freelance",
+        period: "Oct 2026 - Present",
+        duration: "3 mos",
+        location: "San Francisco, California, United States",
+        locationType: "Remote",
+        isCurrent: true,
+        category: "AI & Audio",
+        bullets: [
+          "Contributed to the development of machine learning-driven speech captioning models by providing high-quality, ground-truth data annotations.",
+          "Evaluated and validated audio-to-text alignment for audiobook clips, ensuring precise delivery cues (e.g., emotive markers such as [whispering] or [shouting]) were accurately captured.",
+          "Maintained a high accuracy threshold of 70%+, ensuring strict adherence to project guidelines to optimize model training efficiency."
+        ],
+        skills: [
+          "English",
+          "Speech Captioning",
+          "Audio-to-Text Alignment"
+        ]
+      },
+      {
+        id: "argos-ai-specialist",
+        role: "AI Audio Transcription - Word Alignment Specialist",
+        employmentType: "Freelance",
+        period: "Sep 2026 - Oct 2026",
+        duration: "2 mos",
+        location: "San Francisco, California, United States",
+        locationType: "Remote",
+        isCurrent: false,
         category: "AI & Audio",
         summary: "Supporting the development of AI speech technologies by ensuring precise alignment between spoken audio and transcripts for a large-scale annotation project.",
         bullets: [
@@ -82,11 +121,9 @@ export const WORK_EXPERIENCES: CompanyExperience[] = [
         ],
         skills: [
           "Audio Transcription",
+          "Attention to Detail",
           "Speech AI Alignment",
-          "Word Timestamping",
-          "Audio Segmentation",
-          "Acoustic Event Tagging",
-          "Attention to Detail"
+          "Word Timestamping"
         ]
       }
     ]
@@ -113,27 +150,35 @@ export const WORK_EXPERIENCES: CompanyExperience[] = [
         role: "Information Systems Security Intern",
         employmentType: "Internship",
         period: "Sep 2026 - Present",
-        duration: "2 mos",
+        duration: "4 mos",
         location: "Quezon City, National Capital Region, Philippines",
         locationType: "Hybrid",
         isCurrent: true,
         category: "IT & Security",
-        summary: "Information Systems Security Intern supporting daily database operations, IT service management, and records management.",
+        summary: "Information Systems Security Intern supporting daily database operations, directory and access management, IT service management (ITSM), and records management.",
         bullets: [
-          "Performed daily database synchronization by connecting to remote servers via SSH (PuTTY) and extracting SQL scripts for scheduled updates",
-          "Cleaned and validated SQL scripts, then executed them statement by statement through the command line (CMD and bash) to update the Oracle Employee Directory and create the data view",
-          "Documented step-by-step procedures to standardize recurring tasks and support knowledge transfer",
-          "Managed IT Service Management (ITSM) service request tickets: categorized, assigned to the proper department and personnel, responded to requesters through email templates, and closed resolved tickets",
-          "Organized and maintained the department's digital and physical records, including folder structuring, sorting, and merging, and handled document routing with logbook tracking"
+          "Performed daily database synchronization: connected to remote servers via SSH (PuTTY), extracted SQL scripts, cleaned and validated them, and transferred them through the command line (CMD).",
+          "Executed validated SQL scripts statement by statement through PuTTY and bash to update the Oracle employee directory, a critical production task covering personnel records and credentials. Commended for accuracy, trained fellow interns to perform it, and wrote step-by-step procedures to reduce human error.",
+          "Audited employee credentials in Oracle Directory Manager (ODM): cross-checked records against reference files, queried the database with Oracle SQL Developer, and added, updated, or revoked entries. Removed obsolete access in line with the principle of least privilege.",
+          "Processed End-User Application Access Requests into standardized CSV files and consolidated them in a master grant/revoke workbook for monthly tracking and audit history.",
+          "Managed ITSM service requests: triaged and assigned tickets, responded to requesters through email templates, and closed resolved tickets.",
+          "Learned firewall architecture, security monitoring, and network defense practices (IP and connection blocking, ping testing) through a guided data center tour.",
+          "Completed Fortinet NSE 1 and NSE 2 and the Asian Development Bank Institute Cybersecurity certification.",
+          "Maintained records: document routing with logbook tracking, file copies, scanning and digitizing, asset disposal inventories, and preparation of forms and disbursement documents.",
+          "Assisted with improving department access on a Microsoft cloud platform."
         ],
         skills: [
           "Database Queries",
           "Identity and Access Management (IAM)",
+          "Oracle Directory Manager (ODM)",
+          "Oracle SQL Developer",
           "SSH / PuTTY",
-          "Oracle Database",
-          "Bash & CMD Scripting",
-          "ITSM Ticketing",
-          "System Security Protocols"
+          "Bash & CMD",
+          "ITSM Service Management",
+          "Firewall & Network Defense",
+          "Fortinet NSE 1 & 2",
+          "Records & Audit Tracking",
+          "Microsoft Cloud Access"
         ]
       }
     ]
@@ -298,15 +343,44 @@ export const WORK_EXPERIENCES: CompanyExperience[] = [
   }
 ];
 
+const APPLIED_TOOLING_DOMAINS = [
+  {
+    title: "AI & Visual Annotation",
+    icon: <Cpu className="w-4 h-4 text-cyan-400" />,
+    tools: ["CVAT", "Roboflow (SAM & SAM 2)"],
+    description: "Computer vision dataset labeling, instance segmentation, and automated mask refinement using Segment Anything Models (SAM / SAM 2)."
+  },
+  {
+    title: "Data Integration & BI",
+    icon: <BarChart3 className="w-4 h-4 text-amber-400" />,
+    tools: ["Pentaho", "Power BI"],
+    description: "ETL pipeline workflows, structured data cleansing, and interactive business intelligence dashboards for operational reporting."
+  },
+  {
+    title: "Scripting & Notebooks",
+    icon: <Terminal className="w-4 h-4 text-blue-400" />,
+    tools: ["Python", "Google Colab"],
+    description: "Data validation scripts, exploratory analysis, and reproducible ML/annotation experiments in cloud notebook environments."
+  },
+  {
+    title: "Version Control & Collaboration",
+    icon: <GitBranch className="w-4 h-4 text-emerald-400" />,
+    tools: ["Git", "GitHub"],
+    description: "Branching workflows, pull requests, issue tracking, and collaborative source control across full-stack and data projects."
+  }
+];
+
 export const WorkExperienceSection: React.FC = () => {
   const [selectedFilter, setSelectedFilter] = useState<string>("All");
 
+  const allRoles = WORK_EXPERIENCES.flatMap((company) => company.roles);
+
   const filterOptions = [
-    { label: "All Roles", value: "All", count: 6 },
-    { label: "Active Roles", value: "Current", count: 2 },
-    { label: "IT & Security", value: "IT & Security", count: 1 },
-    { label: "AI & Audio", value: "AI & Audio", count: 2 },
-    { label: "Research & QA", value: "Research & QA", count: 3 }
+    { label: "All Roles", value: "All", count: allRoles.length },
+    { label: "Active Roles", value: "Current", count: allRoles.filter((r) => r.isCurrent).length },
+    { label: "IT & Security", value: "IT & Security", count: allRoles.filter((r) => r.category === "IT & Security").length },
+    { label: "AI & Audio", value: "AI & Audio", count: allRoles.filter((r) => r.category === "AI & Audio").length },
+    { label: "Research & QA", value: "Research & QA", count: allRoles.filter((r) => r.category === "Research & QA").length }
   ];
 
   // Helper to test if a company has roles matching the filter
@@ -358,7 +432,7 @@ export const WorkExperienceSection: React.FC = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-zinc-400 text-base md:text-lg max-w-2xl mx-auto font-light leading-relaxed"
           >
-            Hands-on industry experience across information systems security, AI audio annotation, market research verification, and database operations.
+            3+ years of hands-on experience across information systems security, AI speech & visual data annotation, business intelligence tooling, and quality assurance.
           </motion.p>
 
           <motion.div 
@@ -568,7 +642,62 @@ export const WorkExperienceSection: React.FC = () => {
             ))}
           </AnimatePresence>
         </div>
+
+        {/* Applied Technical, BI & Annotation Experience Highlight */}
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="mt-10 bg-zinc-950/60 backdrop-blur-xl border border-zinc-800/80 rounded-3xl p-6 sm:p-8 md:p-10 relative overflow-hidden shadow-2xl"
+        >
+          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-500 opacity-60" />
+
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-6 border-b border-zinc-800/60">
+            <div className="flex items-center gap-4">
+              <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-zinc-900 to-zinc-800 border border-cyan-500/30 flex items-center justify-center shadow-lg text-cyan-400">
+                <Wrench className="w-5 h-5" />
+              </div>
+              <div>
+                <h3 className="text-xl md:text-2xl font-bold text-white">
+                  Applied Data, BI &amp; Annotation Experience
+                </h3>
+                <p className="text-xs md:text-sm text-zinc-400 font-light mt-0.5">
+                  Hands-on tooling used across ETL workflows, computer vision annotation, analytics, and collaborative engineering
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {APPLIED_TOOLING_DOMAINS.map((domain) => (
+              <div
+                key={domain.title}
+                className="bg-zinc-900/40 rounded-2xl p-5 border border-zinc-800/50 hover:border-zinc-700/60 transition-colors"
+              >
+                <div className="flex items-center gap-2.5 mb-2.5">
+                  {domain.icon}
+                  <h4 className="text-sm font-bold text-white">{domain.title}</h4>
+                </div>
+                <p className="text-xs text-zinc-400 leading-relaxed font-light mb-3.5">
+                  {domain.description}
+                </p>
+                <div className="flex flex-wrap gap-1.5">
+                  {domain.tools.map((tool) => (
+                    <span
+                      key={tool}
+                      className="px-2.5 py-1 rounded-lg bg-zinc-800/80 border border-zinc-700/60 text-zinc-200 text-[11px] font-mono"
+                    >
+                      {tool}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </motion.div>
       </div>
     </section>
   );
 };
+
